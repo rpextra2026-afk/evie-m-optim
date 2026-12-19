@@ -1,0 +1,30 @@
+{
+  "scientific_configurations": 312,
+  "execution_shards": 49,
+  "cases": [
+    "Burgers1D",
+    "GrayScottEquation",
+    "Heat2D_LongTime",
+    "Heat2D_Multiscale",
+    "Heat2D_VaryingCoef",
+    "KuramotoSivashinskyEquation",
+    "NS2D_BackStep",
+    "Poisson2D_Classic",
+    "PoissonND",
+    "Wave1D",
+    "Wave2D_LongTime"
+  ],
+  "tiers": {
+    "core-k2": 39,
+    "core-k3": 90,
+    "task-scale": 18,
+    "specialist": 12,
+    "breadth": 95,
+    "precision": 8,
+    "batch": 10,
+    "gate-parameter": 28,
+    "fixed-collocation": 12
+  },
+  "source_hash": "28fc1d9f81bd0e5eeda6e4590f8ef3b270b970bbc3d836a242f5f9edec30c255",
+  "no_training_horizons_shortened": true
+}

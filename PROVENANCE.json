@@ -1,0 +1,34 @@
+{
+  "scientific_source_sha256": {
+    "evie_m.py": "a7b75b31200570605e7caf878dbc04c8c5a6e187fd8f4537a5f9dbf9a47d2a54",
+    "revision/current_projected/gate.py": "e2a1bec1dd2f56bdd70bc1925ab28b83959b37dcda42cc8bd777fa7dd1b284ad",
+    "revision/current_projected/optimizer.py": "3a74abb75c31228dee9dec9382b95e05552108d9946b249a4cc8d70249b1e439",
+    "pde_campaign/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pde_campaign/analysis/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pde_campaign/analysis/inference.py": "e1189a6a721fd16e4f6fbede0803d4b43a648d4933f6713d836c53fa095306c7",
+    "pde_campaign/analysis/pareto.py": "3c1686cd8a8fce9701a69ccec92585faaf7b15948ecd7a724cfb509ba6bc3d27",
+    "pde_campaign/analysis/report.py": "d1af27d0faabe609c83ae59e835fae60e3114597963406315d29be7090f9bb0e",
+    "pde_campaign/analysis/resources.py": "466e7ecd989c2a89409e102f8e0d503817d21ef3f66b9de1bc0b5008c522ca6e",
+    "pde_campaign/benchmarks/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pde_campaign/benchmarks/manufactured.py": "976908b55a864d4aae6064e369dff30da0ab878e8273aa77b7a12a7c649b2629",
+    "pde_campaign/benchmarks/pinnacle.py": "12b6533a889572995934cd8c79ddff50b4f8cb2a0e203c3f5354e41eafc38a9f",
+    "pde_campaign/benchmarks/verify.py": "1cb2c45bde294368fc936878bbdfddd56f360b1cf452a31f8cea14f3c6cc15c6",
+    "pde_campaign/execution/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pde_campaign/execution/audit.py": "38ad4c9a26662beb6f27ad1802d0f5a944900b8d8ae62583263e17919f102800",
+    "pde_campaign/execution/io.py": "b763138f6a2324db28fc242733e88a9763eb57e965c5d089f7d98aafcc547d0d",
+    "pde_campaign/execution/preflight.py": "48387d09cdd3d72caa1c7367fdbc94c53fab55f72ff8f9db19410b97d0425fdc",
+    "pde_campaign/execution/training.py": "c5e32d822f49882d227e61c179234dc91dbd2fdff0589dafe71f704ee6508a94",
+    "pde_campaign/execution/worker.py": "cf2c2d0a1c62125aa34b1c4556487599cb8a8039ab8cdbe7e292299891f16739",
+    "pde_campaign/optimizers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pde_campaign/optimizers/methods.py": "e2c387112e6b63bcffef2d2336b6aca147ee1793e5b9cd72e37ee90244f636ed",
+    "pde_campaign/optimizers/pde_aware.py": "f5e9d34f7e9ae884169e1d0616e8c2e63161f388e654452601d6675c30ab0cfb",
+    "pde_campaign/optimizers/vendor/soap.py": "9e9021335ad02371584622fa256e73fe75f3eb74446a8d8a216e956534148f6b",
+    "pde_campaign/optimizers/vendor/EPO_LICENSE": "0b507994174f0f37bd323beb9c18ed0811e7be4b69b1b9302e25e4dc78f83cf1",
+    "pde_campaign/optimizers/vendor/SOAP_LICENSE": "c77e3df866b9eed32fa87976d0d9f1912d8a6fb697ce522cecdc0d5dee309188"
+  },
+  "upstream_commit": "6f8d69c9c84c41d19644e4ceebdc64c4a11d3adf",
+  "optimizer_package": {
+    "name": "evie-m-optim",
+    "version": "0.1.0"
+  }
+}

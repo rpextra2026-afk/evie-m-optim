@@ -1,0 +1,617 @@
+{
+  "cases": {
+    "Burgers1D": {
+      "bbox": [
+        -1,
+        1,
+        0,
+        1
+      ],
+      "geometry": "GeometryXTime",
+      "groups_k3": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "native_reference_rows": 1111,
+      "objectives": [
+        "pde_0",
+        "ic_1",
+        "dirichletbc_2"
+      ],
+      "outputs": [
+        {
+          "name": "y_1"
+        }
+      ],
+      "reference_files": {
+        "ref/burgers1d.dat": "3b6d31d895022b397330091ace59220167f0918c2ed616ed2ae5b1458eede5eb"
+      },
+      "sha256": "6435a41b1fd0534d64906a0d1bdf18beadd744940174eb6174125cb48c5a7e40",
+      "source_sha256": "30169b33fdc5fdf2909373f98aac9b3b47e04604e803903670f8bc51492d8dbf",
+      "upstream_training_counts": {
+        "boundary": 2048,
+        "initial": 2048,
+        "interior": 8192
+      }
+    },
+    "GrayScottEquation": {
+      "bbox": [
+        -1,
+        1,
+        -1,
+        1,
+        0,
+        200
+      ],
+      "geometry": "GeometryXTime",
+      "groups_k3": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        []
+      ],
+      "native_reference_rows": 210000,
+      "objectives": [
+        "pde_0",
+        "pde_1",
+        "ic_1",
+        "ic_2"
+      ],
+      "outputs": [
+        {
+          "name": "y_1"
+        },
+        {
+          "name": "y_2"
+        }
+      ],
+      "reference_files": {
+        "ref/grayscott.dat": "dac3fa26e413c16e799cba667b147f608e5e7de5ce616ca3f83d638b7638cd33"
+      },
+      "sha256": "41b925be55c5be84f425f6f1f840f1bc80eb31138e9f824f90383bde6daf853a",
+      "source_sha256": "30169b33fdc5fdf2909373f98aac9b3b47e04604e803903670f8bc51492d8dbf",
+      "upstream_training_counts": {
+        "boundary": 8192,
+        "initial": 8192,
+        "interior": 32768
+      }
+    },
+    "Heat2D_LongTime": {
+      "bbox": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        100
+      ],
+      "geometry": "GeometryXTime",
+      "groups_k3": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "native_reference_rows": 96192,
+      "objectives": [
+        "pde_0",
+        "ic_1",
+        "dirichletbc_2"
+      ],
+      "outputs": [
+        {
+          "name": "y_1"
+        }
+      ],
+      "reference_files": {
+        "ref/heat_longtime.dat": "0a97936a1f5b7a346d6a10bfe927702a0587ef1020416e33cbab299a3ee3e9c0"
+      },
+      "sha256": "3642ff4e7a5de709e408d5d58ae3760e88f536680f7afdee61539ecc8b77dc11",
+      "source_sha256": "30169b33fdc5fdf2909373f98aac9b3b47e04604e803903670f8bc51492d8dbf",
+      "upstream_training_counts": {
+        "boundary": 8192,
+        "initial": 8192,
+        "interior": 32768
+      }
+    },
+    "Heat2D_Multiscale": {
+      "bbox": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        5
+      ],
+      "geometry": "GeometryXTime",
+      "groups_k3": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "native_reference_rows": null,
+      "objectives": [
+        "pde_0",
+        "ic_1",
+        "dirichletbc_2"
+      ],
+      "outputs": [
+        {
+          "name": "y_1"
+        }
+      ],
+      "reference_files": {},
+      "sha256": "8272e51fed172430ce4a31bad8979b239c0f5871f11920a046d92095583f4bdd",
+      "source_sha256": "30169b33fdc5fdf2909373f98aac9b3b47e04604e803903670f8bc51492d8dbf",
+      "upstream_training_counts": {
+        "boundary": 8192,
+        "initial": 8192,
+        "interior": 32768
+      }
+    },
+    "Heat2D_VaryingCoef": {
+      "bbox": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        5
+      ],
+      "geometry": "GeometryXTime",
+      "groups_k3": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "native_reference_rows": 50133,
+      "objectives": [
+        "pde_0",
+        "ic_1",
+        "dirichletbc_2"
+      ],
+      "outputs": [
+        {
+          "name": "y_1"
+        }
+      ],
+      "reference_files": {
+        "ref/heat_2d_coef_256.dat": "7ed2638934676cca632c70eb8499f345e9977fecdecaaa70a131851a00ab3d9b",
+        "ref/heat_darcy.dat": "c28092b1b7073841940909e87ef55c1d92cc492e83b526e803645e1415eefb30"
+      },
+      "sha256": "6a14b45f2b62c99f7e1b00cb475d288310c13bb471d401326fdb3ea963b34f94",
+      "source_sha256": "30169b33fdc5fdf2909373f98aac9b3b47e04604e803903670f8bc51492d8dbf",
+      "upstream_training_counts": {
+        "boundary": 8192,
+        "initial": 8192,
+        "interior": 32768
+      }
+    },
+    "KuramotoSivashinskyEquation": {
+      "bbox": [
+        0,
+        6.283185307179586,
+        0,
+        1
+      ],
+      "geometry": "GeometryXTime",
+      "groups_k3": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        []
+      ],
+      "native_reference_rows": 128512,
+      "objectives": [
+        "pde_0",
+        "ic_1"
+      ],
+      "outputs": [
+        {
+          "name": "y_1"
+        }
+      ],
+      "reference_files": {
+        "ref/Kuramoto_Sivashinsky.dat": "69e51dde32bd6f1b1c50ce7ec077d1f8e6d602e736cb263952236d5408b7fe43"
+      },
+      "sha256": "be45a10b44a3f1a093bf231cf7ce7fc2588914b01c032dd44017f6d77729c480",
+      "source_sha256": "30169b33fdc5fdf2909373f98aac9b3b47e04604e803903670f8bc51492d8dbf",
+      "upstream_training_counts": {
+        "boundary": 2048,
+        "initial": 2048,
+        "interior": 8192
+      }
+    },
+    "NS2D_BackStep": {
+      "bbox": [
+        0,
+        4,
+        0,
+        2
+      ],
+      "geometry": "CSGDifference",
+      "groups_k3": [
+        [
+          0,
+          1,
+          2
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "native_reference_rows": 12910,
+      "objectives": [
+        "momentum_x",
+        "momentum_y",
+        "continuity",
+        "dirichletbc_1",
+        "dirichletbc_2",
+        "dirichletbc_3",
+        "dirichletbc_4",
+        "dirichletbc_5"
+      ],
+      "outputs": [
+        {
+          "name": "u"
+        },
+        {
+          "name": "v"
+        },
+        {
+          "name": "p"
+        }
+      ],
+      "reference_files": {
+        "ref/ns_0_obstacle.dat": "13e1d9fa1584faf01a9757af1723b2050c68aefc93d64a5309bb1e222f23d465"
+      },
+      "sha256": "002ea58edd610847a76dc56ab5f88ea2d8487ca8d6ded684cac07722194095f3",
+      "source_sha256": "30169b33fdc5fdf2909373f98aac9b3b47e04604e803903670f8bc51492d8dbf",
+      "upstream_training_counts": {
+        "boundary": 2048,
+        "initial": null,
+        "interior": 8192
+      }
+    },
+    "Poisson2D_Classic": {
+      "bbox": [
+        -0.5,
+        0.5,
+        -0.5,
+        0.5
+      ],
+      "geometry": "CSGDifference",
+      "groups_k3": [
+        [
+          0
+        ],
+        [],
+        [
+          1,
+          2
+        ]
+      ],
+      "native_reference_rows": 1246,
+      "objectives": [
+        "pde_0",
+        "dirichletbc_1",
+        "dirichletbc_2"
+      ],
+      "outputs": [
+        {
+          "name": "y_1"
+        }
+      ],
+      "reference_files": {
+        "ref/poisson1_cg_data.dat": "2b9873fa4175fc26a8d62a7c4ea0f3e3239f9106b25ba622a77fd95fafa48490"
+      },
+      "sha256": "7b3b390cfa327ed35524e01c8fb77f31bcc5452bb76943e528d831397dc5d394",
+      "source_sha256": "30169b33fdc5fdf2909373f98aac9b3b47e04604e803903670f8bc51492d8dbf",
+      "upstream_training_counts": {
+        "boundary": 2048,
+        "initial": null,
+        "interior": 8192
+      }
+    },
+    "PoissonND": {
+      "bbox": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "geometry": "Hypercube",
+      "groups_k3": [
+        [
+          0
+        ],
+        [],
+        [
+          1
+        ]
+      ],
+      "native_reference_rows": null,
+      "objectives": [
+        "pde_0",
+        "dirichletbc_1"
+      ],
+      "outputs": [
+        {
+          "name": "y_1"
+        }
+      ],
+      "reference_files": {},
+      "sha256": "00e9f85b95d0d467d14fc3ed12a919c1973b0aca6e3f6b34a9efd7e913ab61a0",
+      "source_sha256": "30169b33fdc5fdf2909373f98aac9b3b47e04604e803903670f8bc51492d8dbf",
+      "upstream_training_counts": {
+        "boundary": 8192,
+        "initial": null,
+        "interior": 32768
+      }
+    },
+    "Wave1D": {
+      "bbox": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "geometry": "Rectangle",
+      "groups_k3": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "native_reference_rows": null,
+      "objectives": [
+        "pde_0",
+        "neumannbc_1",
+        "dirichletbc_2",
+        "dirichletbc_3"
+      ],
+      "outputs": [
+        {
+          "name": "y_1"
+        }
+      ],
+      "reference_files": {},
+      "sha256": "0bd0435305f0b03ee2e9a61700e0b06c5e34679930bc911cae275480c3e487f3",
+      "source_sha256": "30169b33fdc5fdf2909373f98aac9b3b47e04604e803903670f8bc51492d8dbf",
+      "upstream_training_counts": {
+        "boundary": 2048,
+        "initial": null,
+        "interior": 8192
+      }
+    },
+    "Wave2D_LongTime": {
+      "bbox": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        100
+      ],
+      "geometry": "GeometryXTime",
+      "groups_k3": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "native_reference_rows": null,
+      "objectives": [
+        "pde_0",
+        "ic_1",
+        "dirichletbc_2"
+      ],
+      "outputs": [
+        {
+          "name": "y_1"
+        }
+      ],
+      "reference_files": {},
+      "sha256": "b6c43e0db101dbcd43a616fc1295cfc206dd88ea498d40ebae9f2ec5e7a88e5c",
+      "source_sha256": "30169b33fdc5fdf2909373f98aac9b3b47e04604e803903670f8bc51492d8dbf",
+      "upstream_training_counts": {
+        "boundary": 8192,
+        "initial": 8192,
+        "interior": 32768
+      }
+    }
+  },
+  "commit": "6f8d69c9c84c41d19644e4ceebdc64c4a11d3adf",
+  "license": "See included official LICENSE",
+  "sources": {
+    "LICENSE": "bdd7a2ea18cf6c97ea84544dc6c4738277d47685629a2af15f1414f929ae26aa",
+    "benchmark.py": "ddaeb6615bbe5e77da1997c2683385cb268d928e47994d8940295335c39e7afc",
+    "deepxde/__about__.py": "e9cb9de69569c2732ccfa7f165503aa96710552a4b41777475d37a8a9fb533ff",
+    "deepxde/__init__.py": "344613073e815211be274fbc717ee030dc48a34eac5f6d918a27b87dbe10752d",
+    "deepxde/backend/__init__.py": "4a85119e3d8f27a2b71123d88072eef3a19b164dab56da5c9eed13c779a52773",
+    "deepxde/backend/backend.py": "c545aad8e11f67d4e3a20241128c560f1d3b51fc98cf06499db338fd0cecc58c",
+    "deepxde/backend/jax/__init__.py": "dd8dfd5dac10705a459a50662cc1f7a4248becad410d8a817e79e254600cde90",
+    "deepxde/backend/jax/tensor.py": "fa99d31d77df3d5bc9729b7a3adbcb734e833dec160cd91ef2b3dce10f254c52",
+    "deepxde/backend/paddle/__init__.py": "918ccefd6fefbd71545e0e401abd0be927c77c671ed7cb7c493b0a0a446aef1c",
+    "deepxde/backend/paddle/tensor.py": "2b15e0c98f8508e0336726ee649685c097d430c06bfba2762e5d6b4d2af0da81",
+    "deepxde/backend/pytorch/__init__.py": "dd8dfd5dac10705a459a50662cc1f7a4248becad410d8a817e79e254600cde90",
+    "deepxde/backend/pytorch/tensor.py": "d799988c77130bca6d050e0615229bbbf3d8e47934854c1ca8c62afff9657ba8",
+    "deepxde/backend/set_default_backend.py": "eb7fa31b641c657a556956d1b0803b5d7dbe6fab607323331d883b5167c46520",
+    "deepxde/backend/tensorflow/__init__.py": "4516153482e84fe1c45e83ef6bb1db41391b63a08e177965a1889d41639c4297",
+    "deepxde/backend/tensorflow/tensor.py": "98dc46208c28514ae869ea54fefe26b8598a31812ef476f9046fa4a4d2f307b6",
+    "deepxde/backend/tensorflow_compat_v1/__init__.py": "4516153482e84fe1c45e83ef6bb1db41391b63a08e177965a1889d41639c4297",
+    "deepxde/backend/tensorflow_compat_v1/tensor.py": "ebd8cca52ae2679ee43dce5ecb621535412e20ff8efb6ce9dbf68c8902a0a431",
+    "deepxde/callbacks.py": "02609af851b36d273578dc5d336f35b8a4b47631b6a3cb4ae9cf0e50ccdc8214",
+    "deepxde/config.py": "ee206a1136ca43c471eb9c3fd0fa952e7fac78eae6afca1307d3ce47c66fa76a",
+    "deepxde/data/__init__.py": "0cef6dd8e9400cd7b3bbda74a5a7e3e2e58dcc3bb08d7a1a6cee4df3ab59a423",
+    "deepxde/data/constraint.py": "d40ed4afeb59ff74e7b0ec2e8cf40135b1d50dfb128c32895e7f6919fe00ab1d",
+    "deepxde/data/data.py": "7bc4960d657efd734ee159e279dda6965c8f818dec601fb9a10c74cbcbe13586",
+    "deepxde/data/dataset.py": "52f24acbc2afef852dc5ccd5989ec0aec4a199180bc136c485cd82430bfe66ee",
+    "deepxde/data/fpde.py": "623c6ad2971b34a12eea7b6b3fca3c81a360806ba37176d9f47c3efd71b598d7",
+    "deepxde/data/func_constraint.py": "9d84e580a09ee460918b052da472a39b42fc414286e4cf29650c14b7c0ebd2df",
+    "deepxde/data/function.py": "0befcc3cfb263ee34a438e034796e75dbaea78b4ec240e1b4eb979bad378db4b",
+    "deepxde/data/function_spaces.py": "6376f4a8345bf1a84ab80e917be0cd342210803c0e6f586da5884abfc3ac7690",
+    "deepxde/data/helper.py": "8f74035463913d94e3fcb2b675f5f837f94bdfda9d0429d820f814c63eff8a06",
+    "deepxde/data/ide.py": "3155fd0350fe947973ae36d817ada508f35d13b151e0f6bf8bd4623bc282bbe6",
+    "deepxde/data/mf.py": "7f8a8eee529172063504ea3e6ead646e4ee3235f178169fbca88a4460fa4d56c",
+    "deepxde/data/pde.py": "c3eae14e4f0fe081f5e7de55d5264f3c706f9ed7e30de45230e2df0a137f40a5",
+    "deepxde/data/pde_operator.py": "8f5baa82602dd4915d94bf4ad47a189a1113d8f7c1e9dcb36fe6fc81de95acab",
+    "deepxde/data/quadruple.py": "60bd6e1ce0e666bcce958930d8f5741743f4878c1e9987af4e7c7b3423567140",
+    "deepxde/data/sampler.py": "2d73517790567638d6179dd5fe6ac98e1f37ca024ae652661532c3d50de93d94",
+    "deepxde/data/triple.py": "2ab70999618ffbd8a3dbf8690dddcacbcfe51849cf213c630b414cae714a760f",
+    "deepxde/display.py": "a416315e8576f16ec73be470df9d16917a5c65fbfb7bb14a90569b9987e6aba0",
+    "deepxde/geometry/__init__.py": "fb2c77a1e350e5807365ca03ed4ecb2634f6b59f58347ca868797a74faeedec5",
+    "deepxde/geometry/csg.py": "338cbeae6e70349b45b9f62aac0e8bfb82c1b75e308b40651e745615c15b4d4c",
+    "deepxde/geometry/geometry.py": "baccbcf1c5079b7e4b6b2cee168adb3f301567321228f9f83b299a9abb89e125",
+    "deepxde/geometry/geometry_1d.py": "f0f27911a9d5a5a81eb051395f59bd01a1ef05bf09112618dd6c98d8189cd9f9",
+    "deepxde/geometry/geometry_2d.py": "c31095378a01c93656d01073451a2a6410ae701a6b834ae4f464a5109481343d",
+    "deepxde/geometry/geometry_3d.py": "4f2b85780f150c72b74b88ffa668833faba3e044049bcedf96132debac61ca09",
+    "deepxde/geometry/geometry_nd.py": "f4a7d8308596cb1850fe090f52b3856f0acd68fc230f965bd1f60aa2447972ff",
+    "deepxde/geometry/pointcloud.py": "0450bfe98a2a81140304bfaf43fe7c8ce7a34e61188be48215006624500383fa",
+    "deepxde/geometry/sampler.py": "5a1d000af39293de662302590eb85d224289a2604c45882518c0415a6ef77bce",
+    "deepxde/geometry/timedomain.py": "b7184d2b3d89aa42dfa5eafc45f73363ed2a4b611043206dbc24813dcf56e3ef",
+    "deepxde/gradients.py": "410b782e40e604757083f37158e61c6232d4b37b1bbe3e427ce745132cc99e5a",
+    "deepxde/icbc/__init__.py": "9be32b432bdf96064122616019f05fa139e3720eb09f14841c148065e31fd2e1",
+    "deepxde/icbc/boundary_conditions.py": "c15905204fb421b306af2a47fbf565a08abd04e7a3657019571c45f4456b63b8",
+    "deepxde/icbc/initial_conditions.py": "5306ca3964cb2d2f8d01805744cea10375c3fffeaec36c2acb51adb2dec59891",
+    "deepxde/losses.py": "c625bc4959f08cf9db8df01c87ea075ec9bad4390d14dff69d1c4c6f670faf66",
+    "deepxde/metrics.py": "4068d3d209ca74c4741656230fde52f4edb1559a24debc1406aa01317cca2406",
+    "deepxde/model.py": "e61c69d11078dde45ffdbd6a3a6b5d2b74abc447f0337987d4f045a7cb6e922f",
+    "deepxde/nn/__init__.py": "35b5f5519f3160a03fa9e481dc4acda377fc5f3eeda454108a73ad2af03686f2",
+    "deepxde/nn/activations.py": "d2306ebf661d2fbd1884e8d569ed56215d112970cd4a4e381439d466b2686b34",
+    "deepxde/nn/initializers.py": "4ec2e2157c38273f6bb12976363271ed863d07d67eaea3f21e47414c8bf40897",
+    "deepxde/nn/jax/__init__.py": "f537ac64515c9c4cc656a9bfe7049e3fe9c1bbb9a8d3700fc59c41468e1b8e11",
+    "deepxde/nn/jax/fnn.py": "6d4a12fa991aae15b696f436d401b037cb5a8a681933445e8b8bd864d1307dea",
+    "deepxde/nn/jax/nn.py": "b88fc8381c312b5b37353ed5d2c4fb689154f5120b6907ed08c69b8f1878cbbb",
+    "deepxde/nn/paddle/__init__.py": "09ca9abd4aeb6a787878f4f1915e90b83dc710188692db0e2f8836bdccefb31c",
+    "deepxde/nn/paddle/deeponet.py": "09ede9f57f9d9911c008f08a8979f8af99b90215a42fef91d30c61d6f8c68e4d",
+    "deepxde/nn/paddle/fnn.py": "a83c2df7de5564fd4c3b9205016d98ae3b949b24d51ef8e929da548982b126c7",
+    "deepxde/nn/paddle/msffn.py": "20570095a3ef7d422edfd5f3b2a2f40a1cab834cbc73cf39db25c735affc9fa0",
+    "deepxde/nn/paddle/nn.py": "8655286a1afc272bd0b86e48ffe97aaeca4f753e51abb3f9fb8467094a3ef63c",
+    "deepxde/nn/pytorch/__init__.py": "b879f0f0b40b8240f91123355ac4999032e76069eb04923ca351a8e4b0ff4e90",
+    "deepxde/nn/pytorch/deeponet.py": "c5ea5a22738b8173d74a73db0ed023dba5d89eacbd3c4c4b7c26f3c327b5d960",
+    "deepxde/nn/pytorch/fnn.py": "81d453360c12b1700beadd9a3677fccc23fb8aa44992d007af7a857f6687aac1",
+    "deepxde/nn/pytorch/mionet.py": "2d41ec784fe57ccc07685df67eb482d46e0ad4ed120b2da5273290ed8e227096",
+    "deepxde/nn/pytorch/nn.py": "eceaecb852f19c95525d37edd7afbe3f1253380a011ffaaa911a6d6c0c5a42d6",
+    "deepxde/nn/regularizers.py": "c497f7940f94d8613822f20b63ad3a041994631eb014597fb9b71789e47cf9ab",
+    "deepxde/nn/tensorflow/__init__.py": "01b3c3be087d0f5fd5988bc011d443c6ae5b3300529b1a3b15c90e41a0dc32c7",
+    "deepxde/nn/tensorflow/deeponet.py": "e1bdf7eae803b575feb52e5f74129eb882921ffe53dd8f8dba0e601fd82eb666",
+    "deepxde/nn/tensorflow/fnn.py": "fc91c5fafeb48c735cfab7b3e08f3972280e741516045fe6bef566524f9755dc",
+    "deepxde/nn/tensorflow/nn.py": "1abf06b0402919388c42185a48c5458f96d602cb24a407513103270a05b54b6a",
+    "deepxde/nn/tensorflow_compat_v1/__init__.py": "d231172990933e69eea3d5526028a56ec0ef54e578865d635c27968ffa44c21f",
+    "deepxde/nn/tensorflow_compat_v1/deeponet.py": "4a442d670e1c5ad57d47b349b3128e2c9225006492f9fe265c05ad9f9d7e9574",
+    "deepxde/nn/tensorflow_compat_v1/fnn.py": "8d394a1f0bd2f5a1cdc7ff2fcf9355e703e020a05e86d6124a8fcade62061575",
+    "deepxde/nn/tensorflow_compat_v1/mfnn.py": "b7f6cf8b2fd3817899c327b590b4f10b4678e76fac4b478f0b6dc87003c2ccce",
+    "deepxde/nn/tensorflow_compat_v1/mionet.py": "92889243a32ec1789d311418e4fb787b22334a47b00bf969e8294977d6674b64",
+    "deepxde/nn/tensorflow_compat_v1/msffn.py": "f05707e283b88c4df43c2147b5a4aa8fd993c358a239aada7a5c248434f0d046",
+    "deepxde/nn/tensorflow_compat_v1/nn.py": "4af8c99b6316fcfea2497451abbb7f00ea49b577196b559fbf318627e4b2d06f",
+    "deepxde/nn/tensorflow_compat_v1/resnet.py": "54cd8534af07ab18a2dd58934f0bd0a434a0153276e4cdee0ad63e40b0dddc09",
+    "deepxde/optimizers/__init__.py": "66c472049aad9dce5396317819d3c2d42539e6c723ca73e019967bb1740895f4",
+    "deepxde/optimizers/config.py": "d89c2855e57fd65b9b2060b6d4762e7552d2b83e38a6cc128604235a86e18591",
+    "deepxde/optimizers/jax/__init__.py": "986391b9dd6c14729a6b14ea2658772a693fdb53d87ea542f646b2211bf58d9d",
+    "deepxde/optimizers/jax/optimizers.py": "d85beca29ade9b3795002babe4ac6c6ad4cd34d12f1a04f6a4791e340b8882fb",
+    "deepxde/optimizers/paddle/__init__.py": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+    "deepxde/optimizers/paddle/optimizers.py": "4ad5abc5a4e89030a8297063dc7c82709f8befe53beb288ee9004ec6eb2785a9",
+    "deepxde/optimizers/pytorch/__init__.py": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+    "deepxde/optimizers/pytorch/optimizers.py": "4c2af9bae83f9928ce4d2bd96c9d2be4c8b8b788b798bbf0abd2f8773ed472a3",
+    "deepxde/optimizers/tensorflow/__init__.py": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+    "deepxde/optimizers/tensorflow/optimizers.py": "385f9b68cdffdef519de49c5ec7084312bc974207f8ed67ac54748abe9126c0e",
+    "deepxde/optimizers/tensorflow/tfp_optimizer.py": "b734c2dbc7aae9542f48dc50938bf2da2a7c8c67303eb267fda9fbba0edd5f10",
+    "deepxde/optimizers/tensorflow_compat_v1/__init__.py": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+    "deepxde/optimizers/tensorflow_compat_v1/optimizers.py": "165301f0d414cb565038720d520229c2788117287287769130b83ce550bbdc5c",
+    "deepxde/optimizers/tensorflow_compat_v1/scipy_optimizer.py": "348105780bc42bd180969325c1ca4a5096265bd982034d1be7ee9da7e427de26",
+    "deepxde/optimizers/tensorflow_compat_v1/tfp_optimizer.py": "c73beccdddab0bb3cdc7eb2cf1b626767e770a684e61274373a4f3b0a7576cf8",
+    "deepxde/real.py": "3366b4f6bac89e27f0e93fd8392ece00f5a6a30e0d97b0d85012999cc76f4d4e",
+    "deepxde/utils/__init__.py": "a941e0bdafc1b6b5e844259c7945e926c0f7b0e3706e3356c317eb6b0e2f8fe9",
+    "deepxde/utils/array_ops_compat.py": "8b3ffd82bc4b74e15a189b9f38564dbedaa269dde5bdb556970af0ed81433b12",
+    "deepxde/utils/external.py": "02d15d65525ca5e2dc35bd39041613eb3c562b5ba7d1f8dd5d4eb2f30f3bc15b",
+    "deepxde/utils/internal.py": "e4c167fecea84323355e39f89d57a703de3752dd61f14018842fd34d813afddd",
+    "deepxde/utils/jax.py": "221ba38a553a771b9770cdbab331a2db7f400fb07c4a2901650ed6f55faa3f35",
+    "deepxde/utils/paddle.py": "104d467735e70236a1cf376bf9a665d49cafb78fb354303caf980066904e0fb7",
+    "deepxde/utils/pytorch.py": "f21ad62790d258ea961abfe1f96f4bb306ee33646f757b8226e57ae0edb3ecca",
+    "deepxde/utils/tensorflow.py": "6185a76c42ae6d0732ffadccf39fe750c01692dc03ed0780077065c686297297",
+    "deepxde/utils/tensorflow_compat_v1.py": "cba1a7e59867f5852b2cee16c175217ef50e56562cf3c01af4a068827c2334e0",
+    "requirements.txt": "c4c780f94b2e85ec83f7276c56c094ddc312561d4d092d55beb2434d9b72a0c9",
+    "src/__init__.py": "7c78ef19b21b7a73cfd63256e60c9fe1b0dbb61b6d59395305480e4c898d23e8",
+    "src/model/__init__.py": "1969ccb0501f28bd3daecd75e64f1f39815e19c58c6a9193f6d7358a3eb5049c",
+    "src/model/fnn.py": "fab52120242f0fdd2b2e8a4b616899b3e6ad0df3d3a2f0b0731bf085f7ab7ad2",
+    "src/model/hard_constraint.py": "fc3a4839e00ff96466e7575b52f2a551fa6dbded5ba724506493fbe9ad8cbced",
+    "src/model/laaf.py": "f536b167b6bd22ca61637f941e0cb0b7067ba8caea1808c053939ecd05165923",
+    "src/optimizer/__init__.py": "1477d72edadf30de054c7c5ed9e1b35420d3a75a3863961d52073aca97bc33c9",
+    "src/optimizer/adam_lbfgs.py": "8150d57ef9865429c6be9b029ec21dd963c7bb9174c05254ea58b4f63d98880f",
+    "src/optimizer/lr_adaptor.py": "619c06cf1f32c508b230af2182e6f7ab8cfca6ea87bdff45c79d474ab59f4b3f",
+    "src/optimizer/multiadam.py": "dc35f763d3f8309d64a68f5dcef800579401806660f8f84835df237850c2c897",
+    "src/optimizer/ntk.py": "e3979e65dbd0fe9903f6209c5e7e80353e680b76076c6378c7fefaba67d88053",
+    "src/pde/baseclass.py": "9fe5fadcfeacea07c53a296524236b345ae6eadc339c101b9a57d02020bbfd00",
+    "src/pde/burgers.py": "467fb558b483f3ec3d63ca5a15a35fb140ccc7daa733e9a6a483fa17295e4753",
+    "src/pde/chaotic.py": "826dc5974f13180f6439326a2c0da74dc677343f6d46af12dafaa69a26e39cf3",
+    "src/pde/heat.py": "ccea2ab321b44a21d66a3f30946b8a0482e829df9577ede08a7ebfbe222799e8",
+    "src/pde/helmholtz.py": "8a23143759bff14d077bc9097d50aa924beb936e84d95dafc96d3c5f7503c589",
+    "src/pde/inverse.py": "e92a3c878104b3430185dbdcfcc62d76b09cfbe84606f4c8645e536387d3f9e7",
+    "src/pde/ns.py": "a49271065be1c52483e19d612e78d7e50281a4ee626b92911e054b7d1ba7dff4",
+    "src/pde/poisson.py": "c6e07ac94ce36ec33bd79c1840133e1967770101cfe429f6ce0e5742c2e48cd0",
+    "src/pde/wave.py": "682a8928564b645ddc186620ffde1541681cea8904ec54c23c48a0c33c827d74",
+    "src/utils/args.py": "93394deaa5b725fdf6f0da7000a3b276854b975b94c1f1b19122daed3307ebba",
+    "src/utils/callbacks.py": "ba0ac633d0cef5b4bc457802b49e75eebfed9ff8e05bb709fc2d13a0c7aeaf65",
+    "src/utils/func_cache.py": "f950d63c3d86ac282772e9c4f75c7bb1d18730f14dd01b509e91585f6a787103",
+    "src/utils/geom.py": "f44df2b9043623888487e4bb48aa407b012bdb128b5b266c3ef666f593139697",
+    "src/utils/plot.py": "6304c891c735be3687c768482eb3748d6f2c9719d0037386f8ac8c00f777a251",
+    "src/utils/random.py": "234aa1eb2a3eb3b41d7b4f5665b1b495325ad84c80da6d4457fbe3949418aeeb",
+    "src/utils/rar.py": "f0af438c96e2d72ad7937b9b6d09a0d8ce79a551c66c67394f348b8e1a330813",
+    "src/utils/summary.py": "7d0ae385e53cbe135f715aac00d64a708a064776dfa8f50dcf60fae57459449f"
+  }
+}
